@@ -43,5 +43,7 @@ async def disarm(file: UploadFile = File(...)):
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     print("Python Backend listening on port 3005")
     uvicorn.run(app, host="0.0.0.0", port=3005)
